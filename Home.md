@@ -4,4 +4,5 @@ Here is a list of formal tools in Go.  Feel free to add your own and organise th
 
 * [Gini](http://github.com/irifrance/gini)
 * [Gophersat](http://github.com/crillab/gophersat)
+* [godel](https://bitbucket.org/MobilityReadingGroup/godel-checker)
 
